@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Term Loan Application Form</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="brand-bar">
+        <div class="container brand-row">
+          <p class="brand-name">Term Loan Application Portal</p>
+        </div>
+      </header>
+
+      <section class="intro-section">
+        <div class="container intro-content">
+          <h1>Comprehensive Loan Application Form</h1>
+          <p class="subtitle">
+            Please complete all sections carefully. The form covers applicant,
+            guarantor, bank, and document details required for processing.
+          </p>
+        </div>
+      </section>
+
+      <main class="content-section">
+        <div class="container">
+          <form id="loanForm" class="application-form" novalidate>
+            <section class="form-section">
+              <h2>1. Applicant Details</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="beneficiaryName">Beneficiary Name</label>
+                  <input id="beneficiaryName" name="beneficiaryName" required />
+                </div>
+                <div class="field">
+                  <label for="applicantGuardianName"
+                    >Father's / Husband's Name</label
+                  >
+                  <input
+                    id="applicantGuardianName"
+                    name="applicantGuardianName"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantDob">Date of Birth</label>
+                  <input id="applicantDob" name="applicantDob" type="date" required />
+                </div>
+                <div class="field">
+                  <label for="applicantGender">Gender</label>
+                  <select id="applicantGender" name="applicantGender" required>
+                    <option value="">Select</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="applicantMaritalStatus">Marital Status</label>
+                  <select
+                    id="applicantMaritalStatus"
+                    name="applicantMaritalStatus"
+                    required
+                  >
+                    <option value="">Select</option>
+                    <option>Single</option>
+                    <option>Married</option>
+                    <option>Widowed</option>
+                    <option>Divorced</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="applicantAadhar">Aadhar Number</label>
+                  <input
+                    id="applicantAadhar"
+                    name="applicantAadhar"
+                    inputmode="numeric"
+                    pattern="[0-9]{12}"
+                    maxlength="12"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantPan">PAN Number</label>
+                  <input
+                    id="applicantPan"
+                    name="applicantPan"
+                    pattern="[A-Z]{5}[0-9]{4}[A-Z]{1}"
+                    maxlength="10"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantCommunity">Community</label>
+                  <input id="applicantCommunity" name="applicantCommunity" required />
+                </div>
+                <div class="field">
+                  <label for="applicantQualification">Qualification</label>
+                  <input
+                    id="applicantQualification"
+                    name="applicantQualification"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantMobile">Mobile Number</label>
+                  <input
+                    id="applicantMobile"
+                    name="applicantMobile"
+                    inputmode="numeric"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantEmail">Email ID</label>
+                  <input
+                    id="applicantEmail"
+                    name="applicantEmail"
+                    type="email"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantAnnualIncome"
+                    >Annual Family Income (in Rs.)</label
+                  >
+                  <input
+                    id="applicantAnnualIncome"
+                    name="applicantAnnualIncome"
+                    type="number"
+                    min="0"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="creditLine">Credit Line</label>
+                  <input id="creditLine" name="creditLine" required />
+                </div>
+                <div class="field">
+                  <label for="loanStatus">Loan Status</label>
+                  <select id="loanStatus" name="loanStatus" required>
+                    <option value="">Select</option>
+                    <option>Fresh</option>
+                    <option>Existing</option>
+                    <option>Closed</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <h2>2. Communication Details (Applicant)</h2>
+              <div class="subsection-header">
+                <h3>Present Address</h3>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="applicantPresentHouseStreet">House No / Street</label>
+                  <input
+                    id="applicantPresentHouseStreet"
+                    name="applicantPresentHouseStreet"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantPresentPoliceStation">Police Station</label>
+                  <input
+                    id="applicantPresentPoliceStation"
+                    name="applicantPresentPoliceStation"
+                    required
+                  />
+                </div>
+                <div class="field field-span-2">
+                  <label for="applicantPresentAddress">Address</label>
+                  <textarea
+                    id="applicantPresentAddress"
+                    name="applicantPresentAddress"
+                    rows="2"
+                    required
+                  ></textarea>
+                </div>
+                <div class="field">
+                  <label for="applicantPresentState">State</label>
+                  <input id="applicantPresentState" name="applicantPresentState" required />
+                </div>
+                <div class="field">
+                  <label for="applicantPresentDistrict">District</label>
+                  <input
+                    id="applicantPresentDistrict"
+                    name="applicantPresentDistrict"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantPresentBlock">Block</label>
+                  <input id="applicantPresentBlock" name="applicantPresentBlock" required />
+                </div>
+                <div class="field">
+                  <label for="applicantPresentVillage">Village</label>
+                  <input
+                    id="applicantPresentVillage"
+                    name="applicantPresentVillage"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantPresentGramPanchayat">Gram Panchayat</label>
+                  <input
+                    id="applicantPresentGramPanchayat"
+                    name="applicantPresentGramPanchayat"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantPresentPinCode">Pin Code</label>
+                  <input
+                    id="applicantPresentPinCode"
+                    name="applicantPresentPinCode"
+                    inputmode="numeric"
+                    pattern="[0-9]{6}"
+                    maxlength="6"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="subsection-header top-space">
+                <h3>Permanent Address</h3>
+                <label class="checkbox-inline">
+                  <input id="copyApplicantAddress" type="checkbox" />
+                  Same as present address
+                </label>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="applicantPermanentHouseStreet">House No / Street</label>
+                  <input
+                    id="applicantPermanentHouseStreet"
+                    name="applicantPermanentHouseStreet"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantPermanentPoliceStation">Police Station</label>
+                  <input
+                    id="applicantPermanentPoliceStation"
+                    name="applicantPermanentPoliceStation"
+                    required
+                  />
+                </div>
+                <div class="field field-span-2">
+                  <label for="applicantPermanentAddress">Address</label>
+                  <textarea
+                    id="applicantPermanentAddress"
+                    name="applicantPermanentAddress"
+                    rows="2"
+                    required
+                  ></textarea>
+                </div>
+                <div class="field">
+                  <label for="applicantPermanentState">State</label>
+                  <input
+                    id="applicantPermanentState"
+                    name="applicantPermanentState"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantPermanentDistrict">District</label>
+                  <input
+                    id="applicantPermanentDistrict"
+                    name="applicantPermanentDistrict"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantPermanentBlock">Block</label>
+                  <input
+                    id="applicantPermanentBlock"
+                    name="applicantPermanentBlock"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantPermanentVillage">Village</label>
+                  <input
+                    id="applicantPermanentVillage"
+                    name="applicantPermanentVillage"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantPermanentGramPanchayat">Gram Panchayat</label>
+                  <input
+                    id="applicantPermanentGramPanchayat"
+                    name="applicantPermanentGramPanchayat"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantPermanentPinCode">Pin Code</label>
+                  <input
+                    id="applicantPermanentPinCode"
+                    name="applicantPermanentPinCode"
+                    inputmode="numeric"
+                    pattern="[0-9]{6}"
+                    maxlength="6"
+                    required
+                  />
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <h2>3. Previous Loan Details (Applicant)</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="applicantOtherLoanAssistance"
+                    >Any other Loan / Financial Assistance from
+                    Central/State Govt</label
+                  >
+                  <select
+                    id="applicantOtherLoanAssistance"
+                    name="applicantOtherLoanAssistance"
+                    required
+                  >
+                    <option value="">Select</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <h2>4. Scheme Details</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="scheme">Scheme</label>
+                  <input id="scheme" name="scheme" required />
+                </div>
+                <div class="field field-span-2">
+                  <label for="purposeOfLoan">Purpose of Loan</label>
+                  <textarea id="purposeOfLoan" name="purposeOfLoan" rows="2" required></textarea>
+                </div>
+                <div class="field">
+                  <label for="sector">Sector</label>
+                  <input id="sector" name="sector" required />
+                </div>
+                <div class="field">
+                  <label for="tradeActivity">Trade / Activity</label>
+                  <input id="tradeActivity" name="tradeActivity" required />
+                </div>
+                <div class="field">
+                  <label for="loanAmountRequested"
+                    >Amount of Loan Requested (in Rs.)</label
+                  >
+                  <input
+                    id="loanAmountRequested"
+                    name="loanAmountRequested"
+                    type="number"
+                    min="0"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="repaymentPeriod"
+                    >Repayment Period (in Years)</label
+                  >
+                  <input
+                    id="repaymentPeriod"
+                    name="repaymentPeriod"
+                    type="number"
+                    min="1"
+                    required
+                  />
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <h2>5. Bank Details (Applicant)</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="applicantBankName">Bank Name</label>
+                  <input id="applicantBankName" name="applicantBankName" required />
+                </div>
+                <div class="field">
+                  <label for="applicantAccountHolderName">Account Holder Name</label>
+                  <input
+                    id="applicantAccountHolderName"
+                    name="applicantAccountHolderName"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantAccountNumber">Account Number</label>
+                  <input
+                    id="applicantAccountNumber"
+                    name="applicantAccountNumber"
+                    inputmode="numeric"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="applicantIfscCode">IFSC Code</label>
+                  <input id="applicantIfscCode" name="applicantIfscCode" required />
+                </div>
+                <div class="field field-span-2">
+                  <label for="applicantBranchAddress">Branch Address</label>
+                  <textarea
+                    id="applicantBranchAddress"
+                    name="applicantBranchAddress"
+                    rows="2"
+                    required
+                  ></textarea>
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <h2>6. Guarantor Details</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="guarantorName">Guarantor Name</label>
+                  <input id="guarantorName" name="guarantorName" required />
+                </div>
+                <div class="field">
+                  <label for="guarantorGuardianName"
+                    >Father's / Husband's Name</label
+                  >
+                  <input id="guarantorGuardianName" name="guarantorGuardianName" required />
+                </div>
+                <div class="field">
+                  <label for="guarantorGender">Gender</label>
+                  <select id="guarantorGender" name="guarantorGender" required>
+                    <option value="">Select</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="guarantorDob">Date of Birth</label>
+                  <input id="guarantorDob" name="guarantorDob" type="date" required />
+                </div>
+                <div class="field">
+                  <label for="relationshipWithApplicant"
+                    >Relationship with Applicant</label
+                  >
+                  <input
+                    id="relationshipWithApplicant"
+                    name="relationshipWithApplicant"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorMaritalStatus">Marital Status</label>
+                  <select
+                    id="guarantorMaritalStatus"
+                    name="guarantorMaritalStatus"
+                    required
+                  >
+                    <option value="">Select</option>
+                    <option>Single</option>
+                    <option>Married</option>
+                    <option>Widowed</option>
+                    <option>Divorced</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="guarantorAadhar">Aadhar Number</label>
+                  <input
+                    id="guarantorAadhar"
+                    name="guarantorAadhar"
+                    inputmode="numeric"
+                    pattern="[0-9]{12}"
+                    maxlength="12"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPan">PAN Number</label>
+                  <input
+                    id="guarantorPan"
+                    name="guarantorPan"
+                    pattern="[A-Z]{5}[0-9]{4}[A-Z]{1}"
+                    maxlength="10"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorCommunity">Community</label>
+                  <input id="guarantorCommunity" name="guarantorCommunity" required />
+                </div>
+                <div class="field">
+                  <label for="guarantorQualification">Qualification</label>
+                  <input
+                    id="guarantorQualification"
+                    name="guarantorQualification"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorMobile">Mobile Number</label>
+                  <input
+                    id="guarantorMobile"
+                    name="guarantorMobile"
+                    inputmode="numeric"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorEmail">Email ID</label>
+                  <input id="guarantorEmail" name="guarantorEmail" type="email" required />
+                </div>
+                <div class="field">
+                  <label for="guarantorOccupation">Occupation</label>
+                  <input id="guarantorOccupation" name="guarantorOccupation" required />
+                </div>
+                <div class="field">
+                  <label for="guarantorAnnualIncome">Annual Family Income</label>
+                  <input
+                    id="guarantorAnnualIncome"
+                    name="guarantorAnnualIncome"
+                    type="number"
+                    min="0"
+                    required
+                  />
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <h2>7. Guarantor Communication Details</h2>
+              <div class="subsection-header">
+                <h3>Present Address</h3>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="guarantorPresentHouseStreet">House No / Street</label>
+                  <input
+                    id="guarantorPresentHouseStreet"
+                    name="guarantorPresentHouseStreet"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPresentWard">Ward</label>
+                  <input id="guarantorPresentWard" name="guarantorPresentWard" required />
+                </div>
+                <div class="field">
+                  <label for="guarantorPresentPoliceStation">Police Station</label>
+                  <input
+                    id="guarantorPresentPoliceStation"
+                    name="guarantorPresentPoliceStation"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPresentState">State</label>
+                  <input id="guarantorPresentState" name="guarantorPresentState" required />
+                </div>
+                <div class="field">
+                  <label for="guarantorPresentDistrict">District</label>
+                  <input
+                    id="guarantorPresentDistrict"
+                    name="guarantorPresentDistrict"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPresentBlock">Block</label>
+                  <input id="guarantorPresentBlock" name="guarantorPresentBlock" required />
+                </div>
+                <div class="field">
+                  <label for="guarantorPresentVillage">Village</label>
+                  <input
+                    id="guarantorPresentVillage"
+                    name="guarantorPresentVillage"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPresentGramPanchayat">Gram Panchayat</label>
+                  <input
+                    id="guarantorPresentGramPanchayat"
+                    name="guarantorPresentGramPanchayat"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPresentPinCode">Pin Code</label>
+                  <input
+                    id="guarantorPresentPinCode"
+                    name="guarantorPresentPinCode"
+                    inputmode="numeric"
+                    pattern="[0-9]{6}"
+                    maxlength="6"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="subsection-header top-space">
+                <h3>Permanent Address</h3>
+                <label class="checkbox-inline">
+                  <input id="copyGuarantorAddress" type="checkbox" />
+                  Same as present address
+                </label>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="guarantorPermanentHouseStreet">House No / Street</label>
+                  <input
+                    id="guarantorPermanentHouseStreet"
+                    name="guarantorPermanentHouseStreet"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPermanentWard">Ward</label>
+                  <input id="guarantorPermanentWard" name="guarantorPermanentWard" required />
+                </div>
+                <div class="field">
+                  <label for="guarantorPermanentPoliceStation">Police Station</label>
+                  <input
+                    id="guarantorPermanentPoliceStation"
+                    name="guarantorPermanentPoliceStation"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPermanentState">State</label>
+                  <input
+                    id="guarantorPermanentState"
+                    name="guarantorPermanentState"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPermanentDistrict">District</label>
+                  <input
+                    id="guarantorPermanentDistrict"
+                    name="guarantorPermanentDistrict"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPermanentBlock">Block</label>
+                  <input
+                    id="guarantorPermanentBlock"
+                    name="guarantorPermanentBlock"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPermanentVillage">Village</label>
+                  <input
+                    id="guarantorPermanentVillage"
+                    name="guarantorPermanentVillage"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPermanentGramPanchayat">Gram Panchayat</label>
+                  <input
+                    id="guarantorPermanentGramPanchayat"
+                    name="guarantorPermanentGramPanchayat"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorPermanentPinCode">Pin Code</label>
+                  <input
+                    id="guarantorPermanentPinCode"
+                    name="guarantorPermanentPinCode"
+                    inputmode="numeric"
+                    pattern="[0-9]{6}"
+                    maxlength="6"
+                    required
+                  />
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <h2>8. Guarantor Previous Loan Details</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="guarantorOtherLoanAssistance"
+                    >Any other Loan / Financial Assistance from
+                    Central/State Govt</label
+                  >
+                  <select
+                    id="guarantorOtherLoanAssistance"
+                    name="guarantorOtherLoanAssistance"
+                    required
+                  >
+                    <option value="">Select</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <h2>9. Guarantor Bank Details</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="guarantorBankName">Bank Name</label>
+                  <input id="guarantorBankName" name="guarantorBankName" required />
+                </div>
+                <div class="field">
+                  <label for="guarantorAccountHolderName">Account Holder Name</label>
+                  <input
+                    id="guarantorAccountHolderName"
+                    name="guarantorAccountHolderName"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorAccountNumber">Account Number</label>
+                  <input
+                    id="guarantorAccountNumber"
+                    name="guarantorAccountNumber"
+                    inputmode="numeric"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="guarantorIfscCode">IFSC Code</label>
+                  <input id="guarantorIfscCode" name="guarantorIfscCode" required />
+                </div>
+                <div class="field field-span-2">
+                  <label for="guarantorBranchAddress">Branch Address</label>
+                  <textarea
+                    id="guarantorBranchAddress"
+                    name="guarantorBranchAddress"
+                    rows="2"
+                    required
+                  ></textarea>
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <h2>10. Document Details</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="docPhotograph">Photograph</label>
+                  <input id="docPhotograph" name="docPhotograph" type="file" accept=".jpg,.jpeg,.png,.pdf" required />
+                </div>
+                <div class="field">
+                  <label for="docSignature">Signature</label>
+                  <input id="docSignature" name="docSignature" type="file" accept=".jpg,.jpeg,.png,.pdf" required />
+                </div>
+                <div class="field">
+                  <label for="docAadharCard">Aadhar Card</label>
+                  <input id="docAadharCard" name="docAadharCard" type="file" accept=".jpg,.jpeg,.png,.pdf" required />
+                </div>
+                <div class="field">
+                  <label for="docPanCard">PAN Card</label>
+                  <input id="docPanCard" name="docPanCard" type="file" accept=".jpg,.jpeg,.png,.pdf" required />
+                </div>
+                <div class="field">
+                  <label for="docMinorityCertificate">Minority Certificate</label>
+                  <input id="docMinorityCertificate" name="docMinorityCertificate" type="file" accept=".jpg,.jpeg,.png,.pdf" required />
+                </div>
+                <div class="field">
+                  <label for="docFamilyIncomeCertificate"
+                    >Family Income Certificate</label
+                  >
+                  <input
+                    id="docFamilyIncomeCertificate"
+                    name="docFamilyIncomeCertificate"
+                    type="file"
+                    accept=".jpg,.jpeg,.png,.pdf"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="docAddressProof">Address Proof</label>
+                  <input id="docAddressProof" name="docAddressProof" type="file" accept=".jpg,.jpeg,.png,.pdf" required />
+                </div>
+                <div class="field">
+                  <label for="docCancelledCheque">Cancelled Cheque</label>
+                  <input
+                    id="docCancelledCheque"
+                    name="docCancelledCheque"
+                    type="file"
+                    accept=".jpg,.jpeg,.png,.pdf"
+                    required
+                  />
+                </div>
+                <div class="field field-span-2">
+                  <label for="docOtherDocuments">Other Documents</label>
+                  <input
+                    id="docOtherDocuments"
+                    name="docOtherDocuments"
+                    type="file"
+                    accept=".jpg,.jpeg,.png,.pdf"
+                    multiple
+                  />
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <h2>11. Final</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="finalSignature">Signature</label>
+                  <input id="finalSignature" name="finalSignature" type="file" accept=".jpg,.jpeg,.png,.pdf" required />
+                </div>
+                <div class="field field-span-2 checkbox-inline">
+                  <input id="declaration" name="declaration" type="checkbox" required />
+                  <label for="declaration">
+                    I confirm that all information provided in this application
+                    form is true and correct.
+                  </label>
+                </div>
+              </div>
+            </section>
+
+            <div class="form-actions">
+              <button id="submitBtn" type="submit">Submit Application</button>
+              <p id="statusMessage" class="status"></p>
+            </div>
+          </form>
+        </div>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

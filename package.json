@@ -1,0 +1,22 @@
+{
+  "name": "loan-webpage",
+  "version": "1.0.0",
+  "description": "Standalone loan questionnaire page with SMS trigger API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "loan",
+    "sms",
+    "questionnaire"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "twilio": "^5.4.2"
+  }
+}
